@@ -6,3 +6,4 @@ pandas==2.2.3
 scipy==1.14.1
 soundfile==0.12.1
 faster-whisper==1.1.0
+setuptools==80.9.0
